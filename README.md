@@ -12,14 +12,22 @@
 <br>
 
 <Br>
-<h1 align="left">Get in Touch! 📬</h1>
+<h1 align="left">📬Mis redes sociales</h1>
 <Br>
 <!--icons and links-->
 <p align="">
 <a href="https://www.linkedin.com/in/1010nishant/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
 <a href="https://x.com/bryanlowkey_" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234980676-61bfb021-ecc8-48f7-88e6-34c1b06c4a58.png" alt="twitter" height="50" width="50" /></a> 
 <a href="https://discordapp.com/users/brynnlvsu" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
-  
+
+<br>
+
+# 🌱 Github 
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=toeasyforbrn&show_icons=true&theme=tokyonight)
+<br>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=toeasyforbrn&layout=compact&theme=tokyonight)
+
+
 </p>
 <h6 align="center">In God We Trust</h6>
 
