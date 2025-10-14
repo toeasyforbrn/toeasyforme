@@ -6,20 +6,21 @@
 ### y me pueden llamar bryan.
 
 
-# 💻 Tech Stack:
+# 💻 Tecnologias que se:
 
-
-🌱 Ahora voy a aprender C#.
-
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,cs)](https://skillicons.dev)
+<br>
 
 <Br>
-<h1 align="center">Get in Touch! 📬</h1>
+<h1 align="left">Get in Touch! 📬</h1>
 <Br>
-<p align="center">
-<a href="mailto:bryanlowky@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/aryagm01@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>    &nbsp;&nbsp;&nbsp;       <a href="https://www.github.com/Aryagm" target="blank"><img align="center" src="https://img.shields.io/badge/Aryagm-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+<!--icons and links-->
+<p align="">
+<a href="https://www.linkedin.com/in/1010nishant/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
+<a href="https://x.com/bryanlowkey_" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234980676-61bfb021-ecc8-48f7-88e6-34c1b06c4a58.png" alt="twitter" height="50" width="50" /></a> 
+<a href="https://discordapp.com/users/brynnlvsu" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
+  
 </p>
-
-
 <h6 align="center">In God We Trust</h6>
 
 ------
